@@ -1,0 +1,502 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto:wght@300;400;700&display=swap');
+
+:root {
+  --primary-color: #8B4513;
+  --secondary-color: #D2B48C;
+  --text-dark: #333;
+  --text-light: #fff;
+  --bg-light: #f9f7f5;
+  --bg-dark: #2c2c2c;
+  --accent-color:#A0522D
+}
+
+body {
+  margin: 0;
+  font-family: 'Roboto', sans-serif;
+  background-color: var(--bg-light);
+  color: var(--text-dark);
+}
+
+/* Header & Navigation */
+header {
+    background-color: #ffffff;  /* White background */
+    padding: 1rem 0;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8em;
+    font-weight: 700;
+    color: #000000;  /* Dark black logo text */
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links li {
+    margin-left: 30px;
+}
+
+.nav-links a {
+    color: #000000;  /* Dark black text for links */
+    font-weight: 500;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #f39c12;  /* Golden yellow hover color */
+}
+
+
+.hero {
+  background: url('https://media.istockphoto.com/id/1010335754/photo/photo-blurred-of-coffee-shop-or-modern-library-abstract-bokeh-light.jpg?s=612x612&w=0&k=20&c=flGA4sPUU5J_4eK2YwVOb5iDmmnFQjbOxVaq12F4FxM=') no-repeat center/cover;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-light);
+  text-align: center;
+  margin-top: -80px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  text-shadow: 2px 2px 5px rgba(0,0,0,0.6);
+}
+
+.hero p {
+  margin-top: 10px;
+  font-size: 1.2rem;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 20px;
+  background: var(--primary-color);
+  color: var(--text-light);
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s;
+  text-decoration: none; /* REMOVE UNDERLINE */
+}
+
+
+.btn:hover {
+  background: var(--secondary-color);
+}
+#about {
+  background-color: #ffffff;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.about-container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+#about h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.5rem;
+  color: var(--primary-color);
+  margin-bottom: 20px;
+}
+
+#about p {
+  font-size: 1rem;
+  max-width: 800px;
+  margin: 0 auto 30px auto;
+  line-height: 1.6;
+  color: #000;  /* Changed from var(--text-dark) to pure black */
+}
+
+.about-images {
+  display: flex;
+  justify-content: center;
+  gap: 30px; /* Gap between images */
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+.about-image-item {
+  text-align: center;
+  flex: 1 1 300px; /* Allow responsiveness */
+  max-width: 300px; /* Limit max width */
+}
+
+.about-image-item img {
+  width: 300px;       /* Fixed width */
+  height: 200px;      /* Fixed height */
+  object-fit: cover;  /* Maintain aspect ratio and crop if needed */
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+/* Optional: add a subtle hover effect for better UX */
+.about-image-item img:hover {
+  transform: scale(1.05);
+}
+
+.image-caption {
+  margin-top: 10px;
+  font-weight: 500;
+  color: var(--text-dark);
+}
+
+
+.section {
+  padding: 80px 0;
+}
+.menu-title {
+  text-align: center;
+  font-size: 2.5rem;
+  margin: 40px 0 30px 0;
+  color: #8B4513;
+  font-family: 'Playfair Display', serif;
+}
+
+/* Top Image Banner */
+.menu-banner-grid {
+  display: flex;
+  justify-content: center;
+  gap: 30px;  /* Space between images */
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+}
+
+.menu-banner-grid img {
+  width: 300px;   /* Final image size */
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.menu-banner-grid img:hover {
+  transform: scale(1.05);
+}
+
+/* Menu Grid */
+.menu-grid {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  flex-wrap: wrap;
+  margin-bottom: 40px;
+}
+
+.column.menu-section {
+  flex: 1 1 45%;
+  text-align: left;
+}
+
+.menu-section h3 {
+  font-size: 1.8rem;
+  color: #000;
+  border-bottom: 2px solid #c0392b;
+  padding-bottom: 5px;
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.menu-item {
+  margin-bottom: 15px;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 10px;
+  text-align: left;
+}
+
+.menu-item h4 {
+  display: flex;
+  justify-content: space-between;
+  font-size: 1rem;
+  margin: 0;
+  color: #333;
+}
+
+.menu-item p {
+  font-size: 0.95rem;
+  margin: 5px 0 0;
+  color: #555;
+}
+
+/* Centered Dinner Section */
+.center-dinner {
+  text-align: left;
+  margin-top: 40px;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.center-dinner h3 {
+  text-align: center;
+  font-size: 1.8rem;
+  color: #000;
+  border-bottom: 2px solid #c0392b;
+  padding-bottom: 5px;
+  margin-bottom: 20px;
+}
+
+.center-dinner .menu-item {
+  text-align: left;
+}
+
+.center-dinner .menu-item h4 {
+  justify-content: space-between;
+  font-size: 1rem;
+  margin: 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .menu-grid {
+    flex-direction: column;
+  }
+
+  .menu-banner-grid {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .column.menu-section, .center-dinner {
+    width: 100%;
+  }
+
+  .menu-banner-grid img {
+    width: 90%;  /* Responsive width on small screens */
+    height: auto;
+  }
+}
+
+
+.gallery-title {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.gallery-grid img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.gallery-grid img:hover {
+  transform: scale(1.05);
+}
+
+#reservation h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+#reservationForm {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+#reservationForm input,
+#reservationForm select,
+#reservationForm button {
+  padding: 10px;
+  font-size: 1rem;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+#reservationForm button {
+  background-color: var(--primary-color);
+  color: var(--text-light);
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+#reservationForm button:hover {
+  background-color: var(--secondary-color);
+}
+
+#confirmationMessage {
+  color: green !important;
+  font-weight: bold;
+  text-align: center;
+  margin-top: 20px;
+}
+
+
+
+
+#location h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.address {
+  text-align: center;
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+  color: #555;
+}
+
+.map-container {
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+/* Blog Section */
+.blog-section {
+  padding: 60px 20px;
+  background-color: #f9f7f5;
+  text-align: center;
+}
+
+.blog-section h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.5rem;
+  color: var(--primary-color);
+  margin-bottom: 40px;
+}
+
+/* Blog Grid Container */
+.blog-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* Blog Post Card */
+.blog-post {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  text-align: left;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.blog-post:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* Blog Image */
+.blog-post img.blog-img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.blog-post img.blog-img:hover {
+  transform: scale(1.03);
+}
+
+/* Blog Text */
+.blog-post h3 {
+  font-size: 1.5rem;
+  color: var(--primary-color);
+  margin-bottom: 10px;
+  font-family: 'Playfair Display', serif;
+}
+
+.blog-post p {
+  font-size: 1rem;
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+/* Read More Link/Button */
+.read-more {
+  text-decoration: none;
+  color: var(--primary-color);
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+.read-more:hover {
+  color: var(--secondary-color);
+}
+
+/* Responsive Tweaks */
+@media (max-width: 768px) {
+  .blog-container {
+    grid-template-columns: 1fr;
+  }
+}
+/* Footer */
+footer {
+  background-color: #cac9c6; /* warm dark brown */
+  color: var(--text-light);
+  padding: 40px 20px;
+  text-align: center;
+}
+
+
+.social-icons {
+  margin-bottom: 20px;
+}
+
+.social-icons a {
+  color: var(--text-light);
+  font-size: 1.8em;
+  margin: 0 15px;
+  transition: color 0.3s ease;
+}
+
+.social-icons a:hover {
+  color: var(--primary-color);
+}
+
+footer p {
+  font-size: 0.9em;
+  color: #aaa;
+}
